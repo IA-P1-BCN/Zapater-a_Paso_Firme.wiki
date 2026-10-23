@@ -29,10 +29,10 @@ Las respuestas a las preguntas 4, 5 y 6 van en "Hoy" o en "Bloqueos", donde enca
 ¿Hay algún riesgo para la fecha de entrega?
 
 #### Temas tratados
-[Avance del proyecto y alcance]: Frase explicativa.
+Avance del proyecto y alcance
 
 #### Decisiones
-[Transpasarnos issues para avanzar]
+Transpasarnos issues para avanzar
 
 #### Acciones
 | Qué | Quién | Para cuándo | Estado |
