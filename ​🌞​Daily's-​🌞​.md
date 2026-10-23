@@ -1,17 +1,17 @@
 #### Datos
 | Campo | Valor |
 | --- | --- |
-| Hora | |
-| Sprint | |
-| Modera y toma acta | |
+| Hora |13:15 |
+| Sprint |1|
+| Modera y toma acta |-|
 | Asistentes | Carla, Pedro |
-| Ausentes | |
+| Ausentes | - |
 
 #### Ronda por persona
 | Persona | Ayer | Hoy | Bloqueos |
 | --- | --- | --- | --- |
-| Carla | | | |
-| Pedro | | | |
+| Carla | Seguimos revisando proyecto| Creado Kanban / Acabada HU-02| HU-02 aptdo 4.4  |
+| Pedro | Seguimos revisando proyecto| Spec HU01 - Creación carpetas spec/AGENTS.md/Ai-log.md |Capacidad. Desarrollo inicial implantación con groq, Docker, mailpit, n8n |
 
 En cada fila resume las respuestas a estas preguntas:
 Ayer: ¿Qué terminaste o avanzaste? (HU y PR)
@@ -29,12 +29,12 @@ Las respuestas a las preguntas 4, 5 y 6 van en "Hoy" o en "Bloqueos", donde enca
 ¿Hay algún riesgo para la fecha de entrega?
 
 #### Temas tratados
-[Tema en negrita]: Frase explicativa.
+[Avance del proyecto y alcance]: Frase explicativa.
 
 #### Decisiones
-[Decisión tomada]
+[Transpasarnos issues para avanzar]
 
 #### Acciones
 | Qué | Quién | Para cuándo | Estado |
 | --- | --- | --- | --- |
-| | | | |
+|Seguir avanzando issues |Todos | Lunes|  En proceso|
