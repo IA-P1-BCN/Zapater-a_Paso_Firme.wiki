@@ -24,9 +24,9 @@ Prioridad: ¿Tu HU es Must? Si no lo es, ¿por qué se trabaja ahora?
 Las respuestas a las preguntas 4, 5 y 6 van en "Hoy" o en "Bloqueos", donde encajen mejor.
 
 #### Comprobaciones de quien modera
-¿Hay PR esperando revisión? ¿Quién las coge?
-¿Se hicieron las acciones de la daily anterior?
-¿Hay algún riesgo para la fecha de entrega?
+¿Hay PR esperando revisión? NO ¿Quién las coge?
+¿Se hicieron las acciones de la daily anterior? SI
+¿Hay algún riesgo para la fecha de entrega? valorando cargas de trabajo
 
 #### Temas tratados
 Avance del proyecto y alcance
