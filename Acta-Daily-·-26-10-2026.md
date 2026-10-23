@@ -1,4 +1,4 @@
-Acta Daily · 26/10/2026
+
 #### Datos
 | Campo | Valor |
 | --- | --- |
