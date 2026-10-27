@@ -1,4 +1,4 @@
-Acta Daily · DD/MM/AAAA
+Acta Daily · 28/10/2026
 #### Datos
 | Campo | Valor |
 | --- | --- |
