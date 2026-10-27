@@ -30,8 +30,8 @@ Las respuestas a las preguntas 4, 5 y 6 van en "Hoy" o en "Bloqueos", donde enca
 ¿Hay algún riesgo para la fecha de entrega? Si, limitación un integrante (Pedro)
 
 #### Temas tratados
-Avance de Flujos
-Visita de Cliente hoy 14:50
+·Avance de Flujos.
+·Visita de Cliente hoy 14:50
 
 #### Decisiones
 Reparto y continuación tareas. 
