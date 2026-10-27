@@ -2,17 +2,17 @@
 #### Datos
 | Campo | Valor |
 | --- | --- |
-| Hora | |
-| Sprint | |
-| Modera y toma acta | |
+| Hora | 15:09|
+| Sprint | 1 |
+| Modera y toma acta | Pedro |
 | Asistentes | Carla, Pedro |
-| Ausentes | |
+| Ausentes | - |
 
 #### Ronda por persona
 | Persona | Ayer | Hoy | Bloqueos |
 | --- | --- | --- | --- |
-| Carla | | | |
-| Pedro | | | |
+| Carla |Flujo 3 |Flujos: 5 - 6 y 7 | Tokens de Opencode, instalación de Claude |
+| Pedro | Instalación Opencode, Final Practica pasteleria| HU01 | PR en main en lugar de dev - Arranque inicial de Opencode - Rehacer el Workflow manual con Gemini|
 
 En cada fila resume las respuestas a estas preguntas:
 Ayer: ¿Qué terminaste o avanzaste? (HU y PR)
@@ -25,17 +25,19 @@ Prioridad: ¿Tu HU es Must? Si no lo es, ¿por qué se trabaja ahora?
 Las respuestas a las preguntas 4, 5 y 6 van en "Hoy" o en "Bloqueos", donde encajen mejor.
 
 #### Comprobaciones de quien modera
-¿Hay PR esperando revisión? ¿Quién las coge?
-¿Se hicieron las acciones de la daily anterior?
-¿Hay algún riesgo para la fecha de entrega?
+¿Hay PR esperando revisión? No ¿Quién las coge? El opuesto al que la genera
+¿Se hicieron las acciones de la daily anterior? Si
+¿Hay algún riesgo para la fecha de entrega? Si, limitación un integrante (Pedro)
 
 #### Temas tratados
-[Tema en negrita]: Frase explicativa.
+Avance de Flujos
+Visita de Cliente hoy 14:50
 
 #### Decisiones
-[Decisión tomada]
+Reparto y continuación tareas. 
 
 #### Acciones
 | Qué | Quién | Para cuándo | Estado |
 | --- | --- | --- | --- |
-| | | | |
+| Continuar H10|Carla|Mañana | Iniciando|
+| Inicio HU05 | Pedro | Mañana | Iniciando |
