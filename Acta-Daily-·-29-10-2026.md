@@ -2,17 +2,17 @@ Acta Daily · 29/10/2026
 #### Datos
 | Campo | Valor |
 | --- | --- |
-| Hora | |
-| Sprint | |
-| Modera y toma acta | |
+| Hora | 15:08 |
+| Sprint | 1 |
+| Modera y toma acta | Pedro |
 | Asistentes | Carla, Pedro |
-| Ausentes | |
+| Ausentes | - |
 
 #### Ronda por persona
 | Persona | Ayer | Hoy | Bloqueos |
 | --- | --- | --- | --- |
-| Carla | | | |
-| Pedro | | | |
+| Carla | HU-10 | HU-07 // Arreglo de errores // Planificando la presentación de mañana con chequeo de errores| Errores sin reparación inmediata- flujo diario |
+| Pedro | Ausencia |Creación issue "Revisión: errorWorkflow y direcciones de correo en los flujos" // specs/0-enrutador-de-la-tienda.md // Creacion Flujo ==. Enrutador de la tienda y migracion HU-01 a subflujo // HU-09 | Docker y subida de archivos |
 
 En cada fila resume las respuestas a estas preguntas:
 Ayer: ¿Qué terminaste o avanzaste? (HU y PR)
@@ -25,17 +25,17 @@ Prioridad: ¿Tu HU es Must? Si no lo es, ¿por qué se trabaja ahora?
 Las respuestas a las preguntas 4, 5 y 6 van en "Hoy" o en "Bloqueos", donde encajen mejor.
 
 #### Comprobaciones de quien modera
-¿Hay PR esperando revisión? ¿Quién las coge?
-¿Se hicieron las acciones de la daily anterior?
-¿Hay algún riesgo para la fecha de entrega?
+¿Hay PR esperando revisión? No ¿Quién las coge? el compañero
+¿Se hicieron las acciones de la daily anterior? Si
+¿Hay algún riesgo para la fecha de entrega? La corrección de errores
 
 #### Temas tratados
-[Tema en negrita]: Frase explicativa.
+Presentación a realizar. HU realizadas. Correcciones en curso para test.
 
 #### Decisiones
-[Decisión tomada]
+Seguir
 
 #### Acciones
 | Qué | Quién | Para cuándo | Estado |
 | --- | --- | --- | --- |
-| | | | |
+| Acabar pulido de errores // Revisar presentación | Ambos |  Mañana | en proceso |
